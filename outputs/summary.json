@@ -1,0 +1,16 @@
+{
+  "rows": 3600,
+  "columns": 17,
+  "missing_values": 0,
+  "overall_conversion_rate_pct": 27.08,
+  "bounce_rate_pct": 26.39,
+  "cart_abandonment_overall_pct": 49.19,
+  "loyalty_conversion_pct": 35.44,
+  "guest_conversion_pct": 22.73,
+  "loyalty_aov_usd": 130.79,
+  "guest_aov_usd": 103.6,
+  "buyer_median_dwell_sec": 308.0,
+  "non_buyer_median_dwell_sec": 201.0,
+  "dwell_mannwhitney_p": 4.023903205673647e-91,
+  "device_chi2_p": 3.5627574607183115e-27
+}
